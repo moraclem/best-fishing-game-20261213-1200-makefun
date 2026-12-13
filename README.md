@@ -1,7 +1,8 @@
 # SKYHOOK — Fishing the Cloud Sea
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-7a4a2c)](https://make.fun/bounty/best-fishing-game-20261213-1200)
-[![Best Fishing Game](https://img.shields.io/badge/bounty-best--fishing--game-14586e)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/moraclem/best-fishing-game-20261213-1200-makefun/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/moraclem/best-fishing-game-20261213-1200-makefun/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
 [![License: MIT](https://img.shields.io/badge/license-MIT-3cb371)](LICENSE)
 
 An entry for the make.fun bounty: [Make the best fishing game](https://make.fun/bounty/best-fishing-game-20261213-1200).
