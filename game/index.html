@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GLACIERLINE — ice fishing through clear lake ice</title>
+<meta name="description" content="Pick a hole and a watch, work a jig under clear lake ice, read the fight, and see what the day was worth. 20 species, 6 spots, gear shop and catch log.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="lake" width="1280" height="800" tabindex="0" aria-label="GLACIERLINE ice fishing game. Space drops and jigs, W and S set depth, hold Space to reel, A and D steer."></canvas>
+  <p id="fallback">GLACIERLINE needs JavaScript and a canvas to drill its hole.</p>
+</main>
+<script>
+  // Surface any boot error on the page itself instead of failing silently.
+  window.addEventListener('error', function (ev) {
+    var box = document.getElementById('fallback');
+    if (box) {
+      box.style.display = 'block';
+      box.textContent = 'Something cracked under the ice: ' + (ev.message || 'unknown error');
+    }
+  });
+</script>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
